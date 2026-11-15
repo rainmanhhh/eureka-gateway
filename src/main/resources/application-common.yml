@@ -12,3 +12,8 @@ logging:
   level:
     # hide eureka heartbeat log
     com.netflix.discovery.shared.resolver.aws.ConfigClusterResolver: warn
+captcha:
+  secondary:
+    # 二次验证：/_captcha/check 成功后写一次性凭证，网关 CaptchaFilter 校验时消费（防绕过/防重放）
+    # expire / keyPrefix 未配置，使用代码默认值 120000ms / "captcha:secondary"
+    enabled: true
