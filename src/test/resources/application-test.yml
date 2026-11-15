@@ -1,0 +1,24 @@
+spring:
+  cloud:
+    gateway:
+      discovery:
+        locator:
+          enabled: false
+      routes: []
+eureka:
+  client:
+    enabled: false
+  instance:
+    prefer-ip-address: false
+ez:
+  gateway:
+    rule-uri: ""
+  auth:
+    service-api-key:
+      value: 98765432109876543210987654321021
+  jwt:
+    secret-key: 12345678901234567890123456789012
+logging:
+  level:
+    root: warn
+    ez.gateway: info
